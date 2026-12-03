@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XReels — Configurações</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="XReels" class="logo" />
+        <div>
+          <h1>XReels</h1>
+          <p class="subtitle">Download & Moldura Vertical para X</p>
+        </div>
+      </div>
+      <span class="badge">v1.0</span>
+    </header>
+
+    <section class="card">
+      <label class="field-label" for="resolution">Resolução da Moldura Vertical</label>
+      <select id="resolution" class="select">
+        <option value="1080x1920">1080 × 1920 (9:16 — Reels / TikTok / Stories)</option>
+        <option value="1080x920">1080 × 920 (Personalizado)</option>
+        <option value="1080x1350">1080 × 1350 (4:5 — Feed Instagram)</option>
+      </select>
+      <p class="hint">
+        Padrão 9:16 (1080×1920) recomendado para Instagram Reels, TikTok e Stories.
+      </p>
+    </section>
+
+    <section class="card">
+      <label class="field-label" for="frameStyle">Estilo do Fundo da Moldura</label>
+      <select id="frameStyle" class="select">
+        <option value="blur">Fundo Desfocado (Blur do próprio vídeo)</option>
+        <option value="black">Fundo Preto (Cinema)</option>
+        <option value="white">Fundo Branco (Minimalista)</option>
+      </select>
+
+      <div class="row">
+        <label class="checkbox-label">
+          <input type="checkbox" id="roundedCorners" checked />
+          <span>Cantos arredondados no vídeo central</span>
+        </label>
+      </div>
+
+      <div class="row">
+        <label class="checkbox-label">
+          <input type="checkbox" id="showWatermark" />
+          <span>Exibir @autor discreto na moldura</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <label class="field-label" for="quickAction">Ação ao clicar no botão do X</label>
+      <select id="quickAction" class="select">
+        <option value="menu">Abrir menu (Capa PNG, MP4, Moldura Vertical)</option>
+        <option value="vertical">Baixar direto Moldura Vertical (1 clique)</option>
+        <option value="mp4">Baixar direto Vídeo MP4 (1 clique)</option>
+        <option value="png">Baixar direto Capa PNG (1 clique)</option>
+      </select>
+    </section>
+
+    <footer class="footer">
+      <span id="status" class="status">Salvo automaticamente</span>
+      <span class="tip">Recarregue o X se necessário</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

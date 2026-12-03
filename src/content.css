@@ -1,0 +1,195 @@
+.xreels-action-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-left: 2px;
+}
+
+.xreels-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34.75px;
+  height: 34.75px;
+  border-radius: 9999px;
+  border: none;
+  background: transparent;
+  color: rgb(113, 118, 123);
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+  position: relative;
+}
+
+.xreels-btn:hover {
+  background-color: rgba(29, 155, 240, 0.12);
+  color: rgb(29, 155, 240);
+}
+
+.xreels-btn:active {
+  transform: scale(0.94);
+}
+
+.xreels-btn.xreels-busy {
+  color: rgb(29, 155, 240);
+  pointer-events: none;
+}
+
+.xreels-btn svg {
+  width: 18.75px;
+  height: 18.75px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.xreels-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(29, 155, 240, 0.25);
+  border-top-color: rgb(29, 155, 240);
+  border-radius: 50%;
+  animation: xreels-spin 0.75s linear infinite;
+}
+
+@keyframes xreels-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Floating Popover Menu */
+.xreels-popover {
+  position: fixed;
+  z-index: 999999;
+  width: 268px;
+  background: #15202b;
+  color: #f7f9f9;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  padding: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  animation: xreels-fade-in 0.12s ease-out;
+}
+
+@keyframes xreels-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.xreels-popover-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 4px;
+}
+
+.xreels-popover-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #8b98a5;
+  letter-spacing: 0.02em;
+}
+
+.xreels-popover-res {
+  font-size: 11px;
+  font-weight: 600;
+  color: #1d9bf0;
+  background: rgba(29, 155, 240, 0.12);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.xreels-menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border: none;
+  background: transparent;
+  color: #f7f9f9;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s ease;
+}
+
+.xreels-menu-item:hover {
+  background: rgba(29, 155, 240, 0.14);
+}
+
+.xreels-menu-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.07);
+  color: #1d9bf0;
+}
+
+.xreels-menu-icon.vertical {
+  background: linear-gradient(135deg, rgba(29, 155, 240, 0.25), rgba(168, 85, 247, 0.25));
+  color: #60a5fa;
+}
+
+.xreels-menu-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.xreels-menu-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f7f9f9;
+}
+
+.xreels-menu-sub {
+  font-size: 11px;
+  color: #8b98a5;
+}
+
+/* Toast notification */
+.xreels-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999999;
+  background: #15202b;
+  color: #f7f9f9;
+  border: 1px solid rgba(29, 155, 240, 0.35);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 340px;
+}
+
+.xreels-toast.error {
+  border-color: rgba(244, 33, 46, 0.55);
+}
+
+.xreels-toast.success {
+  border-color: rgba(0, 186, 124, 0.55);
+}
